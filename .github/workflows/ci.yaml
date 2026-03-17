@@ -4,6 +4,7 @@ on:
   push:
     branches:
     - main
+    - fix-helm-v4.1.1
   pull_request:
 
 jobs:
